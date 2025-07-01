@@ -15,4 +15,3 @@ Advanced features like early stopping & learning rate scheduling
 
 Easy customization for other datasets
 
-📁 Repository: [github.com/yourusername/cnn-image-classifier](https://github.com/yourusername/cnn-image-classifier)
